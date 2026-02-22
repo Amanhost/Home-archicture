@@ -117,7 +117,7 @@ export default function Footer() {
             <h4 className="text-lg font-bold mb-4">Contact Us</h4>
             <div className="space-y-3">
               <a
-                href="tel:+919876543210"
+                href="tel:+916393086517"
                 className="flex items-center space-x-3 text-gray-400 hover:text-white transition-colors"
               >
                 <Phone size={18} />

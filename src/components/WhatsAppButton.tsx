@@ -1,8 +1,9 @@
-import { MessageCircle } from 'lucide-react';
+import { MessageCircle } from "lucide-react";
 
 export default function WhatsAppButton() {
-  const phoneNumber = '919876543210';
-  const message = 'Hi! I would like to inquire about your home architecture design services.';
+  const phoneNumber = "916393086517";
+  const message =
+    "Hi! I would like to inquire about your home architecture design services.";
 
   const whatsappUrl = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`;
 
